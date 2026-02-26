@@ -9,22 +9,22 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false)
 
   return (
-    <header className="border-b border-border bg-white">
+    <header className="border-b-4 border-accent bg-white sticky top-0 z-50">
       {/* Top bar */}
-      <div className="bg-primary text-primary-foreground py-2 px-4 text-sm">
-        <div className="max-w-7xl mx-auto flex justify-between items-center">
+      <div className="bg-primary text-primary-foreground py-3 px-4 text-sm font-medium">
+        <div className="max-w-7xl mx-auto flex justify-center items-center">
           <span>📞 (402) 555-0123 • Nebraska Equipment - HDD Division</span>
         </div>
       </div>
 
       {/* Navigation */}
-      <nav className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3">
-          <Image src="/logo.png" alt="Nebraska Equipment HDD Division" width={60} height={60} className="h-16 w-auto" />
+      <nav className="max-w-7xl mx-auto px-4 py-6 flex items-center justify-between md:justify-center md:gap-12">
+        <Link href="/" className="flex items-center">
+          <Image src="/logo.png" alt="Nebraska Equipment HDD Division" width={70} height={70} className="h-20 w-auto hover:scale-105 transition-transform" />
         </Link>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-10">
           <Link href="/" className="text-foreground font-medium hover:text-primary transition">
             Home
           </Link>

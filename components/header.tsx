@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { Menu, X } from 'lucide-react'
 import { useState } from 'react'
+import Image from 'next/image'
 
 export function Header() {
   const [isOpen, setIsOpen] = useState(false)
@@ -12,14 +13,14 @@ export function Header() {
       {/* Top bar */}
       <div className="bg-primary text-primary-foreground py-2 px-4 text-sm">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
-          <span>📞 (402) 555-0123 • Nebraska Equipment - Your Trusted Machinery Partner</span>
+          <span>📞 (402) 555-0123 • Nebraska Equipment - HDD Division</span>
         </div>
       </div>
 
       {/* Navigation */}
       <nav className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
-        <Link href="/" className="text-2xl font-bold text-foreground tracking-tight">
-          Nebraska Equipment
+        <Link href="/" className="flex items-center gap-3">
+          <Image src="/logo.png" alt="Nebraska Equipment HDD Division" width={60} height={60} className="h-16 w-auto" />
         </Link>
 
         {/* Desktop Menu */}

@@ -1,13 +1,14 @@
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
+import { Hero } from '@/components/hero'
 import { EquipmentCard } from '@/components/equipment-card'
 import { equipment } from '@/lib/equipment'
 import Link from 'next/link'
 import { CheckCircle2 } from 'lucide-react'
 
 export const metadata = {
-  title: 'Nebraska Equipment - Industrial Machinery Sales & Rentals',
-  description: 'Buy and rent quality industrial equipment including excavators, loaders, cranes, and haul trucks.',
+  title: 'Nebraska Equipment HDD Division - Quality Directional Drilling Equipment',
+  description: 'Buy and rent quality directional drilling equipment from industry leaders Ditch Witch and Vermeer.',
 }
 
 export default function Home() {
@@ -16,39 +17,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white flex flex-col">
       <Header />
-
-      {/* Hero Section */}
-      <section className="bg-foreground text-white py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div>
-              <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-                Quality Industrial Equipment for Your Next Project
-              </h1>
-              <p className="text-lg text-gray-300 mb-8">
-                Trusted supplier of heavy machinery, excavators, loaders, and construction equipment for contractors and businesses across Nebraska.
-              </p>
-              <div className="flex gap-4 flex-wrap">
-                <Link
-                  href="/inventory"
-                  className="bg-primary hover:bg-primary/90 text-white font-bold py-3 px-8 transition inline-block"
-                >
-                  Browse Inventory
-                </Link>
-                <Link
-                  href="/contact"
-                  className="border-2 border-white hover:bg-white hover:text-foreground text-white font-bold py-3 px-8 transition inline-block"
-                >
-                  Get a Quote
-                </Link>
-              </div>
-            </div>
-            <div className="bg-muted h-80 flex items-center justify-center border-2 border-primary">
-              <p className="text-muted-foreground text-center">Featured Equipment Display</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <Hero />
 
       {/* Trust Section */}
       <section className="py-12 md:py-16 bg-secondary border-b border-border">
